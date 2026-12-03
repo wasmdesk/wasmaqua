@@ -2,7 +2,7 @@ module github.com/wasmdesk/wasmaqua
 
 go 1.27.2
 
-require github.com/go-embedded-ruby/ruby v0.9.0
+require github.com/go-embedded-ruby/ruby v0.10.0
 
 require (
 	filippo.io/age v1.3.2 // indirect
